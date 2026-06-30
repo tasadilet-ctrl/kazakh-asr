@@ -1,0 +1,24 @@
+# Data
+data/
+
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Training output
+output/
+*.json
+results.json
+
+# Assets (fairseq2 cache)
+assets/
+
+# Notebooks
+*.ipynb
+
+# HF upload temp
+hf_upload/
+
+# OS
+.DS_Store

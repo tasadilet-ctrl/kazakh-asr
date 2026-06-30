@@ -1,0 +1,7 @@
+fairseq2==0.6
+fairseq2n==0.6
+torch>=2.8
+pyarrow
+SoundFile
+librosa
+datasets

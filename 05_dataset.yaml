@@ -1,0 +1,7 @@
+# Dataset card for Kazakh ASR fine-tuning
+# Place in a directory pointed to by FAIRSEQ2_USER_ASSET_DIR
+name: kazakh_asr_dataset
+dataset_family: mixture_parquet_asr_dataset
+dataset_config:
+  data: /data/home/adilet_tasbolat/srp/data/dataset/version=0
+tokenizer_ref: omniASR_tokenizer_v1
