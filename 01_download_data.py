@@ -15,7 +15,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-OUTPUT_BASE = "/data/home/adilet_tasbolat/srp/data"
+OUTPUT_BASE = "/data/home/<user>/srp/data"
 
 
 def find_cached_parts():

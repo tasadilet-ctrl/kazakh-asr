@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-SRP="/data/home/adilet_tasbolat/srp"
+SRP="/data/home/<user>/srp"
 PROJECT="${SRP}/project"
 DATA="${SRP}/data"
 OUT="${SRP}/output"

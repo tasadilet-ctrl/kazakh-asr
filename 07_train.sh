@@ -4,7 +4,7 @@
 
 set -euo pipefail
 
-SRP_DIR="/data/home/adilet_tasbolat/srp"
+SRP_DIR="/data/home/<user>/srp"
 PROJECT_DIR="${SRP_DIR}/project"
 OUTPUT_DIR="${SRP_DIR}/output"
 ASSET_DIR="${SRP_DIR}/assets"
